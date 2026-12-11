@@ -5,7 +5,7 @@ A tiny, generic link relay page hosted on GitHub Pages.
 ## What it does
 
 Opening the page with a `to` query parameter redirects the browser to a
-`hatch://chat/<id>` deep link:
+`hatch://thread/<id>` deep link:
 
 ```
 https://quirune.github.io/muse-chat-relay/?to=<chat-id>

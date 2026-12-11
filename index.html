@@ -9,7 +9,7 @@
 (function(){
   var id = new URLSearchParams(location.search).get("to") || "";
   if (/^[0-9a-fA-F-]{36}$/.test(id)) {
-    location.replace("hatch://chat/" + id);
+    location.replace("hatch://thread/" + id);
   }
 })();
 </script>
